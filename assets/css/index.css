@@ -1,0 +1,76 @@
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.foto_de_perfil {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #000;
+
+}
+
+.previa {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #000;
+
+}
+
+.trilho {
+    width: 85px;
+    height: 35px;
+    background-color: #4d4d4d;
+    border-radius: 150px;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+
+.trilho .indicador {
+    width: 35px;
+    height: 35px;
+    background-color: #000;
+    border-radius: 50%;
+    transform: scale(.9);
+    position: absolute;
+    left: 0;
+    transition:.5s;
+}
+
+.trilho.dark {
+    background-color: #c3c3c3;
+}
+
+.trilho.dark .indicador {
+    left: 50px;
+    background-color: #fff;
+}
+
+body.dark {
+    background-color: #000;
+}
+
+h1.dark {
+    color: #fff;
+}
+
+p.dark {
+    color: #fff;
+}
+
+h2.dark {
+    color: #fff;
+}
+
+body.dark .previa {
+    border: 3px solid #c3c3c3;
+}
+
+body.dark .foto_de_perfil {
+    border: 3px solid #c3c3c3;
+}
